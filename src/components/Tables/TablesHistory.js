@@ -67,7 +67,7 @@ function TablesHistory() {
           </Td>
           <Td>
             <Text fontSize="md" color={textColor} fontWeight="light" pb=".5rem">
-              {history.user.name}
+              {history.user?.name}
             </Text>
           </Td>
           <Td>
